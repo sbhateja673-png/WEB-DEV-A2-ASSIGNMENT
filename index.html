@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Async Weather Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="default-weather">
+  <div class="weather-overlay" id="weatherOverlay"></div>
+
+  <main class="app">
+    <h1>☁ Async Weather Tracker</h1>
+
+    <section class="top-section">
+      <div class="search-card card">
+        <label for="cityInput">Search City</label>
+        <div class="search-row">
+          <input type="text" id="cityInput" placeholder="Enter city name" />
+          <button id="searchBtn">Search</button>
+        </div>
+        <p class="hint">Example: Delhi, Mumbai, London, Tokyo</p>
+      </div>
+
+      <div class="weather-card card">
+        <h2>Weather Info</h2>
+        <div id="weatherResult" class="weather-result">
+          <p class="muted">Search for a city to see weather details.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="history-card card">
+      <div class="history-header">
+        <h2>Recent Search History</h2>
+        <button id="clearHistoryBtn" class="clear-btn">Clear</button>
+      </div>
+      <div id="historyList" class="history-list">
+        <p class="muted">No recent searches yet.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
